@@ -1,20 +1,20 @@
 {
-  "name": "ntplib",
-  "package": "ntplib",
-  "version": "1.0.0",
-  "title": "مكتبة ntplib — مكتبة ntplib للغة APL للغة APL",
-  "description": "مكتبة ntplib للغة APL. كلمات عربية للغة APL تلف حزمة ntplib.",
-  "entry": "ntplib_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ntplib"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ntplib"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ntplib"
+ "name": "ntplib",
+ "package": "ntplib",
+ "version": "1.0.0",
+ "title": "مكتبة ntplib للغة APL",
+ "description": "مكتبة ntplib للغة APL. كلمات عربية للغة APL تلف حزمة ntplib.",
+ "entry": "ntplib_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ntplib"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ntplib"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ntplib"
 }
